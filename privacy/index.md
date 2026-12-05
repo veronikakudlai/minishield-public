@@ -8,7 +8,7 @@ lang: en
 # MiniShield Privacy Policy
 
 **Effective date:** 5 November 2026  
-**Last updated:** 27 November 2026  
+**Last updated:** 5 December 2026  
 **Privacy contact:** [privacy_policy.ios@proton.me](mailto:privacy_policy.ios@proton.me)  
 **App support:** [GitHub Issues](https://github.com/veronikakudlai/minishield-public/issues)
 
@@ -25,7 +25,9 @@ To apply the protection options you select, the App may store the following on y
 - whether protection is enabled, your selected mode and feature preferences, including confirmation for supported messenger links;
 - full-site exclusions, cookie-only exclusions and site-compatibility exclusions (which disable native CSS hiding);
 - locally stored rules, their versions, checksums and information used to validate updates and restore a previous version;
-- technical state indicating whether updated settings have been applied to the Safari extension.
+- technical state indicating whether updated settings have been applied to the Safari extension;
+- automatic update preferences and local records of successful or unsuccessful filter update checks, used to schedule subsequent checks;
+- local records of app visit dates and previous rating-prompt requests, including the app version, used to limit how often a rating prompt is requested.
 
 Within permissions granted in Safari, the Web Extension may access information from an open page to identify ad elements, cookie notices and optional sign-in prompts. This may include the page address, DOM structure, element attributes, visible control labels and limited indicators of cookie state. These details are processed locally and are not sent to the developer.
 
@@ -33,7 +35,7 @@ When confirmation is enabled, MiniShield checks supported links to Telegram, Wha
 
 ### 3. Where information is stored
 
-Preferences, exclusions and installed rules are stored locally in an App Group container shared by the App and its extensions. MiniShield does not require a cloud account to provide its core functions. The current version does not synchronize this information through a developer-operated server.
+Preferences, exclusions and installed rules are stored locally in an App Group container shared by the App and its extensions. Automatic update scheduling and rating-prompt records are stored in local app preferences. MiniShield does not require a cloud account to provide its core functions. The current version does not synchronize this information through a developer-operated server.
 
 Information used to recognize page elements is handled in the Safari page context. The App does not maintain a centralized browsing history or a record of every page viewed.
 
@@ -47,7 +49,7 @@ MiniShield does not include advertising analytics SDKs, create a browsing profil
 
 ### 5. Cookie notices and actions on webpages
 
-MiniShield may apply Safari network rules that prevent certain known cookie-notice scripts from loading. If a notice appears, the extension first tries to hide it safely. **If hiding succeeds, it does not perform an automatic cookie-rejection action for that notice**: only the interface visibility changes.
+MiniShield analyzes supported cookie notices on the device, using page text, interface structure and other local signals. MiniShield may apply Safari network rules that prevent certain known cookie-notice scripts from loading. If a notice appears, the extension first tries to hide it safely. **If hiding succeeds, it does not perform an automatic cookie-rejection action for that notice**: only the interface visibility changes.
 
 If the notice remains visible, supported situations and enabled settings may permit MiniShield to attempt rejection of optional cookies and verify the result. This does not guarantee that the website recorded the user's choice. Hiding a notice does not, by itself, establish cookie rejection or that tracking has stopped.
 
@@ -57,7 +59,11 @@ MiniShield is not a VPN, proxy or anonymity service. It works within Safari and 
 
 To provide on-page features, the Safari Web Extension requests access to websites you authorize, communicates with the containing App, and uses current-tab functionality. Safari controls these permissions, including access in private browsing.
 
-When checking for and downloading rule updates, MiniShield establishes HTTPS connections to external file-hosting services, including GitHub services. Those services may receive ordinary connection information, such as IP address, request time and technical HTTP connection data, under its own terms and privacy practices. Update requests do not include browsing history, webpage text or your cookie-consent decisions.
+When checking for and downloading rule updates, MiniShield establishes HTTPS connections to external file-hosting services, including GitHub services. Those services may receive ordinary connection information, such as IP address, request time and technical HTTP connection data, under their own terms and privacy practices. Update requests do not include browsing history, webpage text or your cookie-consent decisions.
+
+Automatic filter update checks are enabled by default and may occur when the App is in use or when iOS permits background refresh. Automatic checks apply to the downloadable filter lists available in your version of MiniShield. You can disable automatic checks in the Filters tab and continue to check for updates manually. The timing of background checks is controlled in part by iOS.
+
+MiniShield may request an App Store rating prompt through Apple's StoreKit framework. Eligibility is determined locally from app visit and prompt history, independently of browsing activity and filtering results. Apple controls whether the prompt is displayed and handles any rating or review you choose to submit under its own privacy practices. MiniShield does not receive your rating or review through this framework.
 
 If you choose to open another app, iOS, that app and its service may handle the link under their own privacy practices. MiniShield does not control that processing or filter traffic from other apps.
 
@@ -65,7 +71,7 @@ App installation and updates, Safari operation and device backups may also invol
 
 ### 7. Retention, choices and deletion
 
-You can change protection modes, turn features off, manage website exclusions and disable Safari extensions through Safari settings. Local rule versions and recovery snapshots remain until replaced or removed through App functionality.
+You can change protection modes, turn features off, manage website exclusions, disable automatic filter updates in the Filters tab and disable Safari extensions through Safari settings. You can also manage in-app ratings and reviews through your device's App Store settings. Local rule versions and recovery snapshots remain until replaced or removed through App functionality.
 
 Removing the App from your device will generally remove its local app data as managed by iOS. Device backups and data held by independent services may remain and must be managed through those services or the relevant device settings.
 
