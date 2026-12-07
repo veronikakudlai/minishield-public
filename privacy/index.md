@@ -8,7 +8,7 @@ lang: en
 # MiniShield Privacy Policy
 
 **Effective date:** 5 November 2026  
-**Last updated:** 5 December 2026  
+**Last updated:** 7 December 2026  
 **Privacy contact:** [privacy_policy.ios@proton.me](mailto:privacy_policy.ios@proton.me)  
 **App support:** [GitHub Issues](https://github.com/veronikakudlai/minishield-public/issues)
 
@@ -23,8 +23,8 @@ MiniShield helps reduce ads, tracking requests, cookie notices and certain intru
 To apply the protection options you select, the App may store the following on your device:
 
 - whether protection is enabled, your selected mode and feature preferences, including confirmation for supported messenger links;
-- full-site exclusions, cookie-only exclusions and site-compatibility exclusions (which disable native CSS hiding);
-- locally stored rules, their versions, checksums and information used to validate updates and restore a previous version;
+- full-site exclusions, cookie-only exclusions and site-compatibility exclusions (which disable native CSS hiding and, where available, optional CNAME filtering for the selected website and its subdomains);
+- locally stored rules, including optional CNAME filters where available, their versions, checksums and information used to validate updates and restore a previous version;
 - technical state indicating whether updated settings have been applied to the Safari extension;
 - automatic update preferences and local records of successful or unsuccessful filter update checks, used to schedule subsequent checks;
 - local records of app visit dates and previous rating-prompt requests, including the app version, used to limit how often a rating prompt is requested.
@@ -63,6 +63,8 @@ When checking for and downloading rule updates, MiniShield establishes HTTPS con
 
 Automatic filter update checks are enabled by default and may occur when the App is in use or when iOS permits background refresh. Automatic checks apply to the downloadable filter lists available in your version of MiniShield. You can disable automatic checks in the Filters tab and continue to check for updates manually. The timing of background checks is controlled in part by iOS.
 
+Versions that offer optional CNAME protection use selected domain aliases from the AdGuard CNAME Trackers list to block certain tracking-related image and ping requests in Strict mode. This protection is off by default. If you enable it, MiniShield obtains signed filter data from its designated GitHub-hosted update source, not by sending browsing activity to AdGuard. The list is applied locally by Safari. Automatic checks for this list occur only while CNAME protection and automatic updates are enabled.
+
 MiniShield may request an App Store rating prompt through Apple's StoreKit framework. Eligibility is determined locally from app visit and prompt history, independently of browsing activity and filtering results. Apple controls whether the prompt is displayed and handles any rating or review you choose to submit under its own privacy practices. MiniShield does not receive your rating or review through this framework.
 
 If you choose to open another app, iOS, that app and its service may handle the link under their own privacy practices. MiniShield does not control that processing or filter traffic from other apps.
@@ -71,7 +73,7 @@ App installation and updates, Safari operation and device backups may also invol
 
 ### 7. Retention, choices and deletion
 
-You can change protection modes, turn features off, manage website exclusions, disable automatic filter updates in the Filters tab and disable Safari extensions through Safari settings. You can also manage in-app ratings and reviews through your device's App Store settings. Local rule versions and recovery snapshots remain until replaced or removed through App functionality.
+You can change protection modes, turn features off, manage website exclusions, disable automatic filter updates in the Filters tab and disable Safari extensions through Safari settings. You can also manage in-app ratings and reviews through your device's App Store settings. Local rule versions and recovery snapshots remain until replaced or removed through App functionality. Where CNAME protection is available, you can disable it without deleting the installed list, or use the available restore or removal action in Filters. Limited version and integrity information may remain locally after removal to prevent unintended installation of older or previously removed updates.
 
 Removing the App from your device will generally remove its local app data as managed by iOS. Device backups and data held by independent services may remain and must be managed through those services or the relevant device settings.
 
@@ -80,6 +82,8 @@ Because the developer does not receive a record of the websites you visit or the
 ### 8. Information security and limitations
 
 MiniShield aims to limit information handling to what is necessary for its features. Information is stored within the device's operating-system environment. Protection-list updates, including cookie-notice blocking rules and domain lists, are downloaded from designated sources. Before applying updates, the App verifies their digital signatures, integrity, and rule format. An update that fails validation is not applied. You can also restore a previously saved version of the lists when needed.
+
+Optional CNAME filtering may interfere with some website resources. A site-compatibility exclusion disables this additional filtering and native CSS hiding on the selected site and its subdomains, without disabling other protection that you have enabled.
 
 No mechanism can provide absolute protection from all ads or tracking technologies. We recommend keeping your device and operating system updated and using available security features such as a device passcode.
 
