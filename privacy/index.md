@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: default
 permalink: /privacy/
 title: MiniShield Privacy Policy
 lang: en
