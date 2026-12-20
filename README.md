@@ -45,23 +45,23 @@ The signed datasets are downloaded and verified **by MiniShield**. Ordinary user
 <!-- MINISHIELD EASYLIST PROVENANCE BEGIN -->
 ## EasyList Cookie provenance
 
-Current signed dataset: **v000010**, **7007** rules. Original source: EasyList Cookie List.
+Current signed dataset: **v000011**, **7024** rules. Original source: EasyList Cookie List.
 
-- Original EasyList commit: [f2779db1d7631fb6818951c17d254a4ed926c4d3](https://github.com/easylist/easylist/commit/f2779db1d7631fb6818951c17d254a4ed926c4d3)
-- Adapted rules: [v000010 rules.json](releases/v000010/rules.json)
+- Original EasyList commit: [4c50a4342c950eecc531bfd07b4b9be802d7ddd9](https://github.com/easylist/easylist/commit/4c50a4342c950eecc531bfd07b4b9be802d7ddd9)
+- Adapted rules: [v000011 rules.json](releases/v000011/rules.json)
 - Signed manifest: [stable.json](stable.json)
-- Release provenance: [v000010 SOURCE.md](releases/v000010/SOURCE.md)
+- Release provenance: [v000011 SOURCE.md](releases/v000011/SOURCE.md)
 - License: [CC BY-SA 3.0](LICENSE)
 <!-- MINISHIELD EASYLIST PROVENANCE END -->
 
 <!-- MINISHIELD HOSTS PROVENANCE BEGIN -->
 ## StevenBlack hosts provenance
 
-Current signed hosts dataset: **v000002**. Original source: Steven Black.
+Current signed hosts dataset: **v000003**. Original source: Steven Black.
 
-- Original commit: [530c7dc68775478f7260c20dd943018a35c65595](https://github.com/StevenBlack/hosts/commit/530c7dc68775478f7260c20dd943018a35c65595)
-- Signed hosts list: [v000002 hosts.txt](hosts/releases/v000002/hosts.txt)
+- Original commit: [93493ee0162650a992e8d416ef940d5a3989ab1c](https://github.com/StevenBlack/hosts/commit/93493ee0162650a992e8d416ef940d5a3989ab1c)
+- Signed hosts list: [v000003 hosts.txt](hosts/releases/v000003/hosts.txt)
 - Signed manifest: [hosts/stable.json](hosts/stable.json)
-- Release provenance: [v000002 SOURCE.md](hosts/releases/v000002/SOURCE.md)
+- Release provenance: [v000003 SOURCE.md](hosts/releases/v000003/SOURCE.md)
 - License: [MIT](hosts/LICENSE-StevenBlack.txt)
 <!-- MINISHIELD HOSTS PROVENANCE END -->
