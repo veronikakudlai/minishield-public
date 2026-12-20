@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: default
 title: MiniShield — Privacy and Support
 permalink: /
 ---
