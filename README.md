@@ -45,12 +45,12 @@ The signed datasets are downloaded and verified **by MiniShield**. Ordinary user
 <!-- MINISHIELD EASYLIST PROVENANCE BEGIN -->
 ## EasyList Cookie provenance
 
-Current signed dataset: **v000011**, **7024** rules. Original source: EasyList Cookie List.
+Current signed dataset: **v000012**, **7043** rules. Original source: EasyList Cookie List.
 
-- Original EasyList commit: [4c50a4342c950eecc531bfd07b4b9be802d7ddd9](https://github.com/easylist/easylist/commit/4c50a4342c950eecc531bfd07b4b9be802d7ddd9)
-- Adapted rules: [v000011 rules.json](releases/v000011/rules.json)
+- Original EasyList commit: [53e525bddc4a5b443fc0a83ac12bf5fa77fee8d0](https://github.com/easylist/easylist/commit/53e525bddc4a5b443fc0a83ac12bf5fa77fee8d0)
+- Adapted rules: [v000012 rules.json](releases/v000012/rules.json)
 - Signed manifest: [stable.json](stable.json)
-- Release provenance: [v000011 SOURCE.md](releases/v000011/SOURCE.md)
+- Release provenance: [v000012 SOURCE.md](releases/v000012/SOURCE.md)
 - License: [CC BY-SA 3.0](LICENSE)
 <!-- MINISHIELD EASYLIST PROVENANCE END -->
 
