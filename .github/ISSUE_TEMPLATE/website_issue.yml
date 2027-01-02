@@ -1,0 +1,64 @@
+name: Report a website issue
+description: Report an unblocked cookie banner or a website that does not work with MiniShield.
+title: "[Website] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve MiniShield! Reports are public. Please remove personal information, account identifiers, private URLs, URL query parameters, and access tokens before submitting. Do not include cookies, passwords, or browsing history.
+  - type: input
+    id: website
+    attributes:
+      label: Website URL
+      description: Enter the public page address where the issue occurs, without sensitive parameters.
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: What happened?
+      options:
+        - Cookie banner is still visible
+        - Website is broken or content is missing
+        - Cookie banner reappears
+        - Other website issue
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the issue
+      description: Tell us what happened, what you expected, and how to reproduce it.
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: MiniShield version
+      description: Enter the app version if known.
+      placeholder: e.g. 1.0.3
+  - type: input
+    id: os_version
+    attributes:
+      label: iOS, iPadOS or macOS version
+      placeholder: e.g. iOS 27.2
+  - type: dropdown
+    id: protection_mode
+    attributes:
+      label: Protection mode
+      options:
+        - Basic
+        - Balanced
+        - Strict
+        - Not sure
+  - type: input
+    id: rules_version
+    attributes:
+      label: Filter rules version (optional)
+      description: Enter the installed version if available.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or diagnostics (optional)
+      description: Attach a screenshot or paste a MiniShield diagnostic report, if available. Remove personal information first.
